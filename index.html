@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Una pregunta especial 💖</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<div class="bg"></div>
+
+<section class="scene active" id="scene1">
+  <div class="card">
+    <h1>Hola amor 💕</h1>
+    <p id="typing"></p>
+    <button class="btn primary" id="toCards">Continuar ✨</button>
+  </div>
+</section>
+
+<section class="scene" id="scene2">
+  <h1 class="section-title">Razones por las que eres especial 💖</h1>
+  <div class="cards">
+
+    <div class="love-card">
+      <h2>✨ Tu forma de ser</h2>
+      <p>Tu ternura, tu forma de hablar y tu corazón hacen todo más bonito.</p>
+    </div>
+
+    <div class="love-card">
+      <h2>💫 Tus ojos</h2>
+      <p>Tus ojos preciosos ese color cafecito que me encanta.</p>
+    </div>
+
+    <div class="love-card">
+      <h2>❤️ A tu lado</h2>
+      <p>Cada momento contigo se convierte en un recuerdo especial.</p>
+    </div>
+
+  </div>
+
+  <button class="btn secondary" id="toQuestion">Siguiente 💌</button>
+</section>
+
+<section class="scene" id="scene3">
+  <div class="card highlight">
+    <h1>¿Quieres ser mi novia? 💍</h1>
+    <div class="actions">
+      <button class="btn yes" id="yes">Sí 💖</button>
+      <button class="btn no" id="no">No 🙈</button>
+    </div>
+  </div>
+</section>
+
+<section class="scene" id="final">
+  <div class="card final">
+    <h1>💖 Sabía que dirías que sí 💖</h1>
+    <p>
+      Prometo cuidarte,<br>
+      respetarte y amarte<br>
+      cada día un poco más.
+    </p>
+  </div>
+</section>
+
+<canvas id="confetti"></canvas>
+
+<script src="logica.js"></script>
+</body>
+</html>
